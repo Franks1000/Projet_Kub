@@ -11,7 +11,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git branch: 'main', url: 'https://github.com/TON_COMPTE/TON_REPO.git'
+                git branch: 'main', url: 'https://github.com/Franks1000/Projet_Kub.git'
             }
         }
 
